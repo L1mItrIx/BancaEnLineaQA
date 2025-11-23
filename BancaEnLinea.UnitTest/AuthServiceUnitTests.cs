@@ -2,7 +2,7 @@
 using BancaEnLinea.Models;
 
 namespace BancaEnLinea.UnitTest
-{ 
+{
     [TestClass]
     public class AuthServiceUnitTests
     {
@@ -36,7 +36,6 @@ namespace BancaEnLinea.UnitTest
             store = new InMemoryStore();
             authService = new AuthService(store);
             resultadoEsperado = false;
-
             var usuario = authService.Login("usuarioInvalido", "passwordIncorrecto");
             resultadoObtenido = (usuario != null);
 

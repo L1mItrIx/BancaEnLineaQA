@@ -517,3 +517,4 @@ C:\Users\l1mit\OneDrive\Documentos\UIA-DESKTOP-2MB67CD\Verificacion\Proyecto\Ban
 C:\Users\l1mit\OneDrive\Documentos\UIA-DESKTOP-2MB67CD\Verificacion\Proyecto\BancaEnLinea.UnitTest\obj\Debug\net8.0\BancaEnLinea.UnitTest.pdb
 C:\Users\l1mit\OneDrive\Documentos\UIA-DESKTOP-2MB67CD\Verificacion\Proyecto\BancaEnLinea.UnitTest\obj\Debug\net8.0\BancaEnLinea.UnitTest.genruntimeconfig.cache
 C:\Users\l1mit\OneDrive\Documentos\UIA-DESKTOP-2MB67CD\Verificacion\Proyecto\BancaEnLinea.UnitTest\obj\Debug\net8.0\ref\BancaEnLinea.UnitTest.dll
+C:\Users\l1mit\OneDrive\Documentos\UIA-DESKTOP-2MB67CD\Verificacion\Proyecto\BancaEnLinea.UnitTest\obj\Debug\net8.0\BancaEnLinea.UnitTest.sourcelink.json
